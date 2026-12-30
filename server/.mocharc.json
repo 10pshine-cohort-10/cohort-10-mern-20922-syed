@@ -1,0 +1,5 @@
+{
+  "extension": ["ts"],
+  "spec": ["tests/**/*.test.ts"],
+  "check-leaks": true
+}
